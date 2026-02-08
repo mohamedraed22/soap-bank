@@ -2,7 +2,7 @@
 // Ce fichier a été généré par Eclipse Implementation of JAXB, v3.0.2 
 // Voir https://eclipse-ee4j.github.io/jaxb-ri 
 // Toute modification apportée à ce fichier sera perdue lors de la recompilation du schéma source. 
-// Généré le : 2026.02.08 à 11:31:26 PM GMT+01:00 
+// Généré le : 2026.02.09 à 12:12:54 AM GMT+01:00 
 //
 
 
@@ -74,6 +74,22 @@ public class ObjectFactory {
      */
     public DepositResponse createDepositResponse() {
         return new DepositResponse();
+    }
+
+    /**
+     * Create an instance of {@link WithdrawRequest }
+     * 
+     */
+    public WithdrawRequest createWithdrawRequest() {
+        return new WithdrawRequest();
+    }
+
+    /**
+     * Create an instance of {@link WithdrawResponse }
+     * 
+     */
+    public WithdrawResponse createWithdrawResponse() {
+        return new WithdrawResponse();
     }
 
 }

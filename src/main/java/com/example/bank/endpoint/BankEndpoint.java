@@ -56,4 +56,19 @@ public class BankEndpoint {
     resp.setNewBalance(newBalance);
     return resp;
   }
+
+  @PayloadRoot(namespace = NAMESPACE_URI, localPart = "WithdrawRequest")
+  @ResponsePayload
+  public WithdrawResponse withdraw(@RequestPayload WithdrawRequest request) {
+
+    BigDecimal newBalance = bankService.withdraw(
+        request.getAccountId(),
+        request.getAmount()
+    );
+
+    WithdrawResponse resp = new WithdrawResponse();
+    resp.setNewBalance(newBalance);
+    return resp;
+  }
+
 }

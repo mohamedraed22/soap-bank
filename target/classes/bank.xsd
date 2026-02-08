@@ -46,22 +46,21 @@
     </xsd:complexType>
   </xsd:element>
 
- <xs:element name="WithdrawRequest">
-    <xs:complexType>
-        <xs:sequence>
-            <xs:element name="accountId" type="xs:string"/>
-            <xs:element name="amount" type="xs:double"/>
-        </xs:sequence>
-    </xs:complexType>
- </xs:element>
+   <xsd:element name="WithdrawRequest">
+    <xsd:complexType>
+      <xsd:sequence>
+        <xsd:element name="accountId" type="xsd:string"/>
+        <xsd:element name="amount" type="xsd:decimal"/>
+      </xsd:sequence>
+    </xsd:complexType>
+  </xsd:element>
 
- <xs:element name="WithdrawResponse">
-    <xs:complexType>
-        <xs:sequence>
-            <xs:element name="newBalance" type="xs:double"/>
-        </xs:sequence>
-    </xs:complexType>
- </xs:element>
-
+  <xsd:element name="WithdrawResponse">
+    <xsd:complexType>
+      <xsd:sequence>
+        <xsd:element name="newBalance" type="xsd:decimal"/>
+      </xsd:sequence>
+    </xsd:complexType>
+  </xsd:element>
 
 </xsd:schema>
